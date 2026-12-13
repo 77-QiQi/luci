@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2009-06-10 03:41+0200\n"
-"PO-Revision-Date: 2026-12-04 17:20+0000\n"
+"PO-Revision-Date: 2026-12-13 08:17+0000\n"
 "Last-Translator: Franco Castillo "
 "<castillofrancodamian@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/openwrt/luci/es/>"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:219
 msgid "!known (not known)"
@@ -172,7 +172,7 @@ msgstr "-- Campo Adicional --"
 #: modules/luci-compat/luasrc/view/cbi/header.htm:8
 #: protocols/luci-proto-3g/htdocs/luci-static/resources/protocol/3g.js:89
 msgid "-- Please choose --"
-msgstr "-- Por favor elija --"
+msgstr "-- Elija una opción --"
 
 #: modules/luci-base/htdocs/luci-static/resources/cbi.js:361
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:1113
@@ -183,7 +183,7 @@ msgstr "-- personalizado --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:121
 msgid "-- default --"
-msgstr ""
+msgstr "-- predeterminado --"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:285
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/mounts.js:387
@@ -209,8 +209,8 @@ msgid ""
 "configuration and are for human reference only."
 msgstr ""
 ". Seleccione los puertos y luego use T y U en cada fila de la VLAN para "
-"asignar o quitar la pertenencia etiquetada o sin etiquetar (nativa), ya sea "
-"vacía, parcial o completa según la selección actual. Las etiquetas "
+"asignar o eliminar la pertenencia etiquetada o sin etiquetar (nativa), ya "
+"sea vacía, parcial o completa según la selección actual. Las etiquetas "
 "opcionales para puertos y VLAN se almacenan en la configuración de LuCI y "
 "son solo como referencia."
 
@@ -597,8 +597,8 @@ msgid ""
 "<abbr title=\"Preboot eXecution Environment\">PXE</abbr> over IPv6 boot "
 "options."
 msgstr ""
-"Opciones de arranque de <abbr title=\"Preboot eXecution Environment\">PXE</"
-"abbr> sobre IPv6."
+"Opciones de arranque de <abbr title=\"Entorno de ejecución previo al "
+"arranque\">PXE</abbr> sobre IPv6."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1208
 msgid "<abbr title=\"Prefix Delegation\">PD</abbr> minimum length"
@@ -606,35 +606,35 @@ msgstr "Longitud mínima de <abbr title=\"Delegación de prefijo\">PD</abbr>"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1011
 msgid "<abbr title=\"Router Advertisement\">RA</abbr> Flags"
-msgstr "Indicadores <abbr title=\"Anuncio de enrutador\">RA</abbr>"
+msgstr "Indicadores <abbr title=\"Anuncio del enrutador\">RA</abbr>"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1149
 msgid "<abbr title=\"Router Advertisement\">RA</abbr> Hop Limit"
-msgstr "Límite de saltos <abbr title=\"Anuncio de enrutador\">RA</abbr>"
+msgstr "Límite de saltos <abbr title=\"Anuncio del enrutador\">RA</abbr>"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1123
 msgid "<abbr title=\"Router Advertisement\">RA</abbr> Lifetime"
-msgstr "Vida útil del <abbr title=\"Anuncio de enrutador\">RA</abbr>"
+msgstr "Vida útil del <abbr title=\"Anuncio del enrutador\">RA</abbr>"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1130
 msgid "<abbr title=\"Router Advertisement\">RA</abbr> MTU"
-msgstr "MTU <abbr title=\"Anuncio de enrutador\">RA</abbr>"
+msgstr "MTU <abbr title=\"Anuncio del enrutador\">RA</abbr>"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1105
 msgid "<abbr title=\"Router Advertisement\">RA</abbr> Reachability Timer"
 msgstr ""
-"Temporizador de alcanzabilidad de <abbr title=\"Router Advertisement\">RA</"
+"Temporizador de alcanzabilidad de <abbr title=\"Anuncio del enrutador\">RA</"
 "abbr>"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1114
 msgid "<abbr title=\"Router Advertisement\">RA</abbr> Retransmission Timer"
 msgstr ""
-"Temporizador de retransmisión de <abbr title=\"Router Advertisement\">RA</"
+"Temporizador de retransmisión de <abbr title=\"Anuncio del enrutador\">RA</"
 "abbr>"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:973
 msgid "<abbr title=\"Router Advertisement\">RA</abbr>-Service"
-msgstr "Servicio <abbr title=\"Anuncio de Enrutador\">RA</abbr>"
+msgstr "Servicio <abbr title=\"Anuncio del enrutador\">RA</abbr>"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/repokeys.js:223
 msgid "<br/>"
@@ -789,7 +789,7 @@ msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:2483
 msgid "A section named \"%s\" already exists"
-msgstr "Ya existe una sección llamada «%s»."
+msgstr "Ya existe una sección llamada «%s»"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1004
 msgid ""
@@ -1464,8 +1464,8 @@ msgid ""
 "Allow <abbr title=\"Prefix Information Option\">PIO</abbr> flags sent in RA "
 "messages, globally for all prefixes."
 msgstr ""
-"Permite que las banderas <abbr title=\"Prefix Information Option\">PIO</"
-"abbr> se envíen en mensajes RA, globalmente para todos los prefijos."
+"Permite que las banderas <abbr title=\"Opción de información de prefijo\">"
+"PIO</abbr> se envíen en mensajes RA, globalmente para todos los prefijos."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/dropbear.js:35
 msgid "Allow <abbr title=\"Secure Shell\">SSH</abbr> password authentication"
@@ -1601,7 +1601,7 @@ msgstr "Siempre activo (núcleo: activado por defecto)"
 msgid ""
 "Always send the chosen DHCP options. Sometimes needed, with e.g. PXELinux."
 msgstr ""
-"Envíe siempre las opciones DHCP elegidas. A veces es necesario, con p.e. "
+"Envíe siempre las opciones DHCP elegidas. A veces es necesario, con p. ej., "
 "PXELinux."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1094
@@ -1614,7 +1614,7 @@ msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:19
 msgid "Amber"
-msgstr ""
+msgstr "Ámbar"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1282
 msgid "Amount of Duplicate Address Detection probes to send"
@@ -1649,7 +1649,7 @@ msgid ""
 "Announce NAT64 prefix in <abbr title=\"Router Advertisement\">RA</abbr> "
 "messages."
 msgstr ""
-"Anuncia prefijo NAT64 en mensajes <abbr title=\"Anuncios de enrutador\">RA</"
+"Anuncia prefijo NAT64 en mensajes <abbr title=\"Anuncio del enrutador\">RA</"
 "abbr>."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1235
@@ -1907,6 +1907,10 @@ msgid ""
 "to leave the channel when a radar is detected. Where all 5 GHz channels are "
 "DFS channels, no channel is found then."
 msgstr ""
+"La selección automática de canales omite los canales DFS. Estos requieren "
+"una comprobación de radar de 1 a 10 minutos antes de que el punto de acceso "
+"se active, y este debe abandonar el canal cuando se detecta un radar. Si "
+"todos los canales de 5 GHz son canales DFS, no se encuentra ningún canal."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:97
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:97
@@ -2083,7 +2087,7 @@ msgstr "Batman-adv"
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/view/batman-adv/status.js:138
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/view/batman-adv/status.js:146
 msgid "Batman-adv Status"
-msgstr "Estado de Batman-adv"
+msgstr "Estado de batman-adv"
 
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/protocol/batadv.js:81
 msgid ""
@@ -2119,7 +2123,7 @@ msgid ""
 "\"Unsaved Changes\" before applying."
 msgstr ""
 "Antes de realizar cambios, asegúrese de tener una forma alternativa de "
-"acceder al dispositivo (por ejemplo, una conexión serie o fuera de banda) y "
+"acceder al dispositivo (p. ej., una conexión serie o fuera de banda) y "
 "revise cada cambio en «Cambios no guardados» antes de aplicarlos."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:354
@@ -2200,7 +2204,7 @@ msgstr "Tasa de bits"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:17
 msgid "Blue"
-msgstr ""
+msgstr "Azul"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:492
 msgctxt "footstrap"
@@ -2232,7 +2236,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:986
 msgid "Both apply to the same interfaces."
-msgstr ""
+msgstr "Ambos se aplican a las mismas interfaces."
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:3118
 #: modules/luci-compat/luasrc/model/network.lua:1421
@@ -2489,8 +2493,8 @@ msgid ""
 "Certificate constraint substring - e.g. /CN=wifi.mycompany.com<br />See "
 "`logread -f` during handshake for actual values"
 msgstr ""
-"Subcadena de restricción de certificado, p. ej. /CN=wifi.mycompany.com<br/"
-">Consulte `logread -f` durante el protocolo de enlace (handshake) para "
+"Subcadena de restricción de certificado, p. ej., /CN=wifi.miempresa.com<br/>"
+"Consulte «logread -f» durante el protocolo de enlace (handshake) para "
 "conocer los valores reales"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2090
@@ -2518,7 +2522,7 @@ msgid ""
 "attributes: EMAIL, DNS, URI) - e.g. DNS:wifi.mycompany.com"
 msgstr ""
 "Restricción(es) de certificado a través de valores de Nombre Alternativo de "
-"Asunto<br />(atributos admitidos: EMAIL, DNS, URI) - p.ej. DNS: "
+"Asunto<br />(atributos admitidos: EMAIL, DNS, URI) - p. ej., DNS: "
 "wifi.miempresa.com"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/iptables.js:54
@@ -2721,7 +2725,7 @@ msgstr "Metadatos del cliente"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:797
 msgid "Client security: %s · %s"
-msgstr ""
+msgstr "Seguridad del cliente: %s · %s"
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3282
 #: modules/luci-base/htdocs/luci-static/resources/form.js:3286
@@ -2776,7 +2780,7 @@ msgstr "Colisiones vistas"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:118
 msgid "Color"
-msgstr ""
+msgstr "Color"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:310
 msgctxt "footstrap"
@@ -2911,7 +2915,7 @@ msgid ""
 "Advertisement\">RA</abbr> messages."
 msgstr ""
 "Configure el anuncio predeterminado de enrutador en los mensajes <abbr "
-"title=\"Anuncio de enrutador\">RA</abbr>."
+"title=\"Anuncio del enrutador\">RA</abbr>."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1209
 msgid ""
@@ -2930,7 +2934,7 @@ msgid ""
 "Configures the operation mode of the <abbr title=\"Router "
 "Advertisement\">RA</abbr> service on this interface."
 msgstr ""
-"Configure el modo de operación del servicio <abbr title=\"Anuncio de "
+"Configure el modo de operación del servicio <abbr title=\"Anuncio del "
 "enrutador\">RA</abbr> en esta interfaz."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1191
@@ -3075,7 +3079,7 @@ msgid ""
 "title=\"Router Advertisement\">RA</abbr> messages."
 msgstr ""
 "Controla los mensajes de solicitud de vecino retransmitidos; publicados en "
-"mensajes de <abbr title=\"Router Advertisement\">RA</abbr>."
+"mensajes de <abbr title=\"Anuncio del enrutador\">RA</abbr>."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1172
 msgid "Controls the receive (RX) flow control"
@@ -3139,7 +3143,7 @@ msgstr "Crear directorio"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:915
 msgid "Create Folder"
-msgstr ""
+msgstr "Crear carpeta"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1554
 msgid "Create interface"
@@ -3171,7 +3175,7 @@ msgstr "Criptografía"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:888
 msgid "Current directory:"
-msgstr ""
+msgstr "Directorio actual:"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:687
 msgid "Current power"
@@ -3180,7 +3184,7 @@ msgstr "Potencia actual"
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:28
 msgctxt "nft meta hour"
 msgid "Current time"
-msgstr "Tiempo actual"
+msgstr "Hora actual"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:29
 msgctxt "nft meta day"
@@ -3790,12 +3794,19 @@ msgid ""
 "global hosts directory (Network &gt; DHCP &gt; odhcpd) is used. Otherwise, a "
 "subdirectory of the global one is recommended (odhcpd only)."
 msgstr ""
+"Directorio donde se almacenará el archivo hosts (mapeo de dirección IP a "
+"nombre de host) de esta interfaz, p. ej., para una instancia de servidor DNS "
+"independiente. Si no se especifica, se utilizará el directorio hosts global "
+"(Red > DHCP > odhcpd). En caso contrario, se recomienda un subdirectorio del "
+"directorio global (solo odhcpd)."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:795
 msgid ""
 "Directory to store the lease files in (one file per interface, their "
 "contents are internal to <code>odhcpd</code>)."
 msgstr ""
+"Directorio donde se almacenarán los archivos de asignación (un archivo por "
+"interfaz, su contenido es interno a <code>odhcpd</code>)."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:2007
 msgid ""
@@ -3984,7 +3995,7 @@ msgstr "No asociar a un puerto y dirección locales"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:663
 msgid "Do not cache negative replies, e.g. for non-existent domains."
 msgstr ""
-"No almacena respuestas negativas en caché, p.ej. para dominios inexistentes."
+"No almacena respuestas negativas en caché, p.ej., para dominios inexistentes."
 
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gre.js:86
 #: protocols/luci-proto-gre/htdocs/luci-static/resources/protocol/gretap.js:91
@@ -4032,7 +4043,7 @@ msgid ""
 "Do not send any <abbr title=\"Router Advertisement, ICMPv6 Type 134\">RA</"
 "abbr> messages on this interface."
 msgstr ""
-"No envía ningún mensaje <abbr title=\"Anuncio de enrutador, ICMPv6 tipo "
+"No envía ningún mensaje <abbr title=\"Anuncio del enrutador, ICMPv6 tipo "
 "134\">RA</abbr> en esta interfaz."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:102
@@ -4277,11 +4288,11 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1862
 msgid "E.g. <code>br-vlan</code> or <code>brvlan</code>."
-msgstr "P. ej. <code>br-vlan</code> o <code>brvlan</code>."
+msgstr "P. ej., <code>br-vlan</code> o <code>brvlan</code>."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1852
 msgid "E.g. eth0, eth1"
-msgstr "P. e. eth0, eth1"
+msgstr "P. ej., eth0, eth1"
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:67
 msgid "EA-bits length"
@@ -4412,7 +4423,7 @@ msgid ""
 msgstr ""
 "Solo una indicación de la longitud del prefijo (por ejemplo, 56), mediante "
 "la cual el operador selecciona el prefijo, o especifique también un prefijo "
-"(por ejemplo, %s)"
+"(p. ej., %s)"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/views.js:62
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:809
@@ -4909,7 +4920,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1064
 msgid "Exclude DFS channels"
-msgstr ""
+msgstr "Excluir canales DFS"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:393
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:285
@@ -4958,8 +4969,8 @@ msgid ""
 "for <abbr title=\"Real-time Block List\">RBL</abbr> services."
 msgstr ""
 "Exime a {loopback_slash_8_v4} y {localhost_v6} de volver a enlazar "
-"comprobaciones, p. ej. para servicios <abbr title=\"Real-time Block "
-"List\">RBL</abbr>."
+"comprobaciones, p. ej., para servicios <abbr title=\"Lista de bloqueo en "
+"tiempo real\">RBL</abbr>."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:485
 msgid "Existing device"
@@ -5019,7 +5030,7 @@ msgstr "Esperando dos valores de prioridad separados por dos puntos"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:83
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:87
 msgid "Expecting: %s"
-msgstr "Esperando: %s"
+msgstr "Se espera: %s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:161
 msgid "Experimental view"
@@ -5228,7 +5239,7 @@ msgid ""
 "{servers_file_entry01}, {servers_file_entry02}."
 msgstr ""
 "Archivo que enumera los resolutores ascendentes, opcionalmente específicos "
-"de dominio, p. ej. {servers_file_entry01}, {servers_file_entry02}."
+"de dominio, p. ej.. {servers_file_entry01}, {servers_file_entry02}."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:3190
 msgid "File not accessible"
@@ -5435,11 +5446,11 @@ msgstr "Para multidifusión, se debe especificar una interfaz saliente (%s)"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1331
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1984
 msgid "For packets originating from this device, e.g. VPN."
-msgstr "Para paquetes que se originan en este dispositivo, por ejemplo, VPN."
+msgstr "Para paquetes que se originan en este dispositivo, p. ej., VPN."
 
 #: modules/luci-base/ucode/template/error403.ut:8
 msgid "Forbidden"
-msgstr ""
+msgstr "Prohibido"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:568
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:657
@@ -5803,6 +5814,8 @@ msgid ""
 "Global directory to store hosts files in (IP address to hostname mapping, "
 "one file per interface)."
 msgstr ""
+"Directorio global para almacenar los archivos de hosts (mapeo de dirección "
+"IP a nombre de host, un archivo por interfaz)."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1968
 msgid "Global network options"
@@ -5981,7 +5994,7 @@ msgstr "Conceder acceso a la pantalla de estado de Wi-Fi"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:16
 msgid "Green"
-msgstr ""
+msgstr "Verde"
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:124
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:124
@@ -6143,7 +6156,7 @@ msgid ""
 "Host-specific lease time, e.g. <code>5m</code>, <code>3h</code>, <code>7d</"
 "code>."
 msgstr ""
-"Tiempo de asignación específico del host, p. e. <code>5m</code>, <code>3h</"
+"Tiempo de asignación específico del host, p. ej., <code>5m</code>, <code>3h</"
 "code>, <code>7d</code>."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/dhcp.js:194
@@ -6178,7 +6191,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:799
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:885
 msgid "Hosts directory"
-msgstr ""
+msgstr "Directorio de hosts"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1335
 msgid ""
@@ -6740,11 +6753,11 @@ msgid ""
 msgstr ""
 "Si la memoria física es insuficiente, los datos no utilizados pueden ser "
 "temporalmente intercambiados a un dispositivo de intercambio (swap), lo que "
-"resulta en una mayor cantidad de <abbr title=\"Memoria de Acceso "
-"Aleatorio\">RAM</abbr> utilizable. Tenga en cuenta que el intercambio de "
-"datos es un proceso muy lento debido a que el dispositivo de intercambio no "
-"puede ser accedido con las altas velocidades de datos de la <abbr "
-"title=\"Memoria de Acceso Aleatorio\">RAM</abbr>."
+"resulta en una mayor cantidad de <abbr title=\"Memoria de acceso aleatorio\">"
+"RAM</abbr> utilizable. Tenga en cuenta que el intercambio de datos es un "
+"proceso muy lento debido a que el dispositivo de intercambio no puede ser "
+"accedido con las altas velocidades de datos de la <abbr title=\"Memoria de "
+"acceso aleatorio\">RAM</abbr>."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1017
 msgid "Ignore"
@@ -6917,7 +6930,7 @@ msgstr "Información"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:24
 msgid "Infrared"
-msgstr ""
+msgstr "Infrarrojo"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routesj.js:232
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/routesj.js:269
@@ -7125,6 +7138,8 @@ msgid ""
 "Interfaces on which odhcpd offers this static lease. If unspecified, odhcpd "
 "offers it on all interfaces."
 msgstr ""
+"Interfaces en las que odhcpd ofrece esta asignación estática. Si no se "
+"especifica, odhcpd la ofrece en todas las interfaces."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:74
 msgid "Interfaces → Devices"
@@ -7530,7 +7545,7 @@ msgstr "Intervalo del último miembro"
 
 #: protocols/luci-proto-batman-adv/htdocs/luci-static/resources/view/batman-adv/status.js:31
 msgid "Last seen"
-msgstr "Última vez visto"
+msgstr "Visto por última vez"
 
 #: protocols/luci-proto-yggdrasil/htdocs/luci-static/resources/protocol/yggdrasil.js:143
 msgid "Latency"
@@ -7587,7 +7602,7 @@ msgstr "Intervalo de paquetes de aprendizaje"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:794
 msgid "Lease directory"
-msgstr ""
+msgstr "Directorio de asignaciones"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:449
 msgid "Lease file"
@@ -8830,6 +8845,8 @@ msgid ""
 "Must match the nft table family that holds the set, as shown by nft list "
 "sets."
 msgstr ""
+"Debe coincidir con la familia de tablas nft que contiene el conjunto, como "
+"se muestra en los conjuntos de listas nft."
 
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan.js:197
 #: protocols/luci-proto-vxlan/htdocs/luci-static/resources/protocol/vxlan6.js:197
@@ -9088,7 +9105,7 @@ msgstr ""
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:896
 msgid "New folder name"
-msgstr ""
+msgstr "Nuevo nombre de carpeta"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:325
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:188
@@ -9142,7 +9159,7 @@ msgstr "Sin NAT-T"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:87
 msgid "No RX signal"
-msgstr "SIn señal RX"
+msgstr "Sin señal RX"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/view/wireguard/status.js:163
 msgid "No WireGuard interfaces configured."
@@ -9323,7 +9340,7 @@ msgstr "No hay reglas en esta cadena."
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:118
 msgid "No self-generated addresses found"
-msgstr ""
+msgstr "No se encontraron direcciones autogeneradas"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1333
 msgid "No special configuration"
@@ -9331,7 +9348,7 @@ msgstr "Sin configuración especial"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:867
 msgid "No subdirectories"
-msgstr ""
+msgstr "Sin subdirectorios"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:233
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1583
@@ -9459,7 +9476,7 @@ msgid ""
 "have problems"
 msgstr ""
 "Nota: algunos controladores Wi-Fi no son totalmente compatibles con 802.11w. "
-"P. ej. mwlwifi puede tener problemas"
+"P. ej., mwlwifi puede tener problemas"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2214
 msgid ""
@@ -9595,8 +9612,8 @@ msgid ""
 "Off: <code>vlanXXX</code>, e.g., <code>vlan1</code>. On: "
 "<code>vlan_tagged_interface.XXX</code>, e.g. <code>eth0.1</code>."
 msgstr ""
-"Apagar: <code>vlanXXX</code>, por ejemplo., <code>vlan1</code>. Encender: "
-"<code>vlan_tagged_interface.XXX</code>, por ejemplo <code>eth0.1</code>."
+"Apagar: <code>vlanXXX</code>, p. ej., <code>vlan1</code>. Activar: <code>"
+"vlan_tagged_interface.XXX</code>, p. ej., <code>eth0.1</code>."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:805
 msgid ""
@@ -9628,12 +9645,12 @@ msgstr "En un l3miss, envíe ARP para resolución IP -> mac"
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:352
 msgctxt "footstrap"
 msgid "On click"
-msgstr ""
+msgstr "Al hacer clic"
 
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:351
 msgctxt "footstrap"
 msgid "On hover"
-msgstr ""
+msgstr "Al pasar el cursor"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/led-trigger/timer.js:12
 msgid "On-State Delay"
@@ -9658,11 +9675,11 @@ msgstr "uno de los siguientes: %s"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:989
 msgid "One of them has an IPv4 address outside the DHCP pools."
-msgstr ""
+msgstr "Uno de ellos tiene una dirección IPv4 fuera de los rangos DHCP."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:987
 msgid "One of them ignores the host."
-msgstr ""
+msgstr "Uno de ellos ignora al host."
 
 #: modules/luci-compat/luasrc/view/cbi/nullsection.htm:17
 #: modules/luci-compat/luasrc/view/cbi/ucisection.htm:22
@@ -9713,7 +9730,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:988
 msgid "Only one of them has an IPv4 address."
-msgstr ""
+msgstr "Solo uno de ellos tiene una dirección IPv4."
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:829
 msgid "Only process ping timeouts if routes exist"
@@ -9721,7 +9738,7 @@ msgstr "Procesa solo las esperas a ping si existe la ruta"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/nftables.js:805
 msgid "Open iptables rules overview…"
-msgstr "Abrir descripción general de las reglas de iptables…"
+msgstr "Abrir vista general de las reglas de iptables…"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:470
 msgid "Open list..."
@@ -9730,7 +9747,7 @@ msgstr "Abrir lista..."
 #: themes/luci-theme-footstrap/htdocs/luci-static/resources/view/footstrap/appearance.js:350
 msgctxt "footstrap"
 msgid "Open submenus"
-msgstr ""
+msgstr "Abrir submenús"
 
 #: protocols/luci-proto-openconnect/htdocs/luci-static/resources/protocol/openconnect.js:63
 msgid "OpenConnect"
@@ -10531,7 +10548,7 @@ msgstr "Realizar la serialización de paquetes salientes (opcional)."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/reboot.js:34
 msgid "Perform reboot"
-msgstr "Reiniciar"
+msgstr "Ejecutar reinicio"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:404
 msgid "Perform reset"
@@ -10581,7 +10598,7 @@ msgstr "Ping al remoto cada n segundos sobre un puerto TCP/UDP"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:23
 msgid "Pink"
-msgstr ""
+msgstr "Rosado"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:91
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:92
@@ -10604,7 +10621,7 @@ msgstr "Por favor, seleccione un archivo de imagen."
 
 #: modules/luci-base/ucode/template/error403.ut:10
 msgid "Please contact your administrator."
-msgstr ""
+msgstr "Por favor, contacte con su administrador."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:788
 msgid "Please enter a VLAN ID between %d and %d."
@@ -11079,7 +11096,7 @@ msgstr "La configuración de PublicKey no es válida"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:21
 msgid "Purple"
-msgstr ""
+msgstr "Púrpura"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:1591
 msgid "Push"
@@ -11366,7 +11383,7 @@ msgstr "Reconectar esta interfaz"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:15
 msgid "Red"
-msgstr ""
+msgstr "Rojo"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/uhttpd.js:14
 msgid "Redirect to HTTPS"
@@ -11444,7 +11461,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:392
 #: protocols/luci-proto-relay/htdocs/luci-static/resources/protocol/relay.js:39
 msgid "Relay"
-msgstr "Relé"
+msgstr "Retransmisor"
 
 #: modules/luci-compat/luasrc/model/network/proto_relay.lua:157
 #: protocols/luci-proto-relay/htdocs/luci-static/resources/protocol/relay.js:36
@@ -11561,23 +11578,24 @@ msgstr "Eliminar la VLAN %d"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:675
 msgid "Remove VLAN %d as tagged from all selected ports"
-msgstr "Quitar la VLAN %d como etiquetada de todos los puertos seleccionados"
+msgstr "Eliminar la VLAN %d como etiquetada de todos los puertos seleccionados"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:674
 msgid "Remove VLAN %d as tagged from selected ports that have it"
 msgstr ""
-"Quitar la VLAN %d como etiquetada de los puertos seleccionados que la tengan"
+"Eliminar la VLAN %d como etiquetada de los puertos seleccionados que la "
+"tengan"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:681
 msgid "Remove VLAN %d as untagged (native) from all selected ports"
 msgstr ""
-"Quitar la VLAN %d como no etiquetada (nativa) de todos los puertos "
+"Eliminar la VLAN %d como no etiquetada (nativa) de todos los puertos "
 "seleccionados"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:680
 msgid "Remove VLAN %d as untagged (native) from selected ports that have it"
 msgstr ""
-"Quitar la VLAN %d como no etiquetada (nativa) de los puertos seleccionados "
+"Eliminar la VLAN %d como no etiquetada (nativa) de los puertos seleccionados "
 "que la tengan"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:826
@@ -11722,7 +11740,8 @@ msgstr "Requiere uso de clave de cert remoto extendido en certificado"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/pwpolicy.js:50
 msgid "Require special characters <br/> (e.g., !, @, #, $, %, &)"
-msgstr "Requiere caracteres especiales <br/> (p. ej., !, @, #, $, %, &)"
+msgstr ""
+"Requiere caracteres especiales <br/> (p. ej., «!», «@», «#», «$», «%», «&»)"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/pwpolicy.js:44
 msgid "Require upper/lower case"
@@ -11735,7 +11754,7 @@ msgstr "Requerido"
 
 #: modules/luci-base/htdocs/luci-static/resources/protocol/dhcp.js:34
 msgid "Required for certain ISPs, e.g. Charter with DOCSIS 3"
-msgstr "Requerido para ciertos ISPs, por ejemplo Charter con DOCSIS 3"
+msgstr "Requerido para ciertos ISPs, p. ej., Charter con DOCSIS 3"
 
 #: protocols/luci-proto-wireguard/htdocs/luci-static/resources/protocol/wireguard.js:129
 msgid "Required. Base64-encoded private key for this interface."
@@ -12120,6 +12139,11 @@ msgid ""
 "134\">RA</abbr> messages. 0 means that this router is not a default router. "
 "Values above 9000 seconds might not work with some older hosts."
 msgstr ""
+"El tiempo de vida del enrutador se publica en los mensajes <abbr "
+"title=\"Anuncio del enrutador, ICMPv6 Tipo 134\">RA</abbr>. Un valor de 0 "
+"indica que este enrutador no es el enrutador predeterminado. Es posible que "
+"los valores superiores a 9000 segundos no funcionen con algunos hosts "
+"antiguos."
 
 #: modules/luci-mod-system/root/usr/share/luci/menu.d/luci-mod-system.json:23
 msgid "Router Password"
@@ -12302,7 +12326,7 @@ msgstr "SSID"
 msgid "SSID and passwords with URIencoded sequences (e.g. %20) may not work."
 msgstr ""
 "Es posible que los SSID y las contraseñas con secuencias codificadas en URI "
-"(por ejemplo, %20) no funcionen."
+"(p. ej., %20) no funcionen."
 
 #: protocols/luci-proto-sstp/htdocs/luci-static/resources/protocol/sstp.js:9
 msgid "SSTP"
@@ -12419,7 +12443,7 @@ msgstr "Desplazar hacia el encabezado"
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:135
 msgctxt "scroll to bottom (the tail) of the log file"
 msgid "Scroll to tail"
-msgstr "Desplazar hacia la cola"
+msgstr "Desplazarse al final"
 
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:142
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:144
@@ -12481,11 +12505,11 @@ msgstr "Seleccione el dispositivo VLAN de Batman…"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:941
 msgid "Select Directory"
-msgstr ""
+msgstr "Seleccionar directorio"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:937
 msgid "Select Folder"
-msgstr ""
+msgstr "Seleccionar carpeta"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:270
 msgid "Select all ports"
@@ -12547,7 +12571,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:52
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/include/40_dhcp.js:121
 msgid "Self-generated IPv6 Addresses"
-msgstr ""
+msgstr "Direcciones IPv6 autogeneradas"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:979
 msgid ""
@@ -13051,7 +13075,7 @@ msgid ""
 "corresponding UID or 1000-1005 to inclusively match all UIDs within the "
 "corresponding range"
 msgstr ""
-"Especifica un UID individual o un rango de UIDs para hacer coincidir, por "
+"Especifique un UID individual o un rango de UIDs para hacer coincidir, por "
 "ejemplo, 1000 para coincidir con el UID correspondiente o 1000-1005 para "
 "coincidir inclusivamente con todos los UIDs dentro del rango correspondiente"
 
@@ -13088,7 +13112,7 @@ msgid ""
 "messages, for example to instruct clients to request further information via "
 "stateful DHCPv6."
 msgstr ""
-"Especifique las banderas enviadas en los mensajes <abbr title=\"Anuncios de "
+"Especifique las banderas enviadas en los mensajes <abbr title=\"Anuncio del "
 "enrutador\">RA</abbr>, por ejemplo, para instruir a los clientes a solicitar "
 "información adicional a través de DHCPv6 con estado."
 
@@ -13098,8 +13122,8 @@ msgid ""
 "mark 255 or 0x0/0x1 to match any even mark value"
 msgstr ""
 "Especifica la marca de firewall (fwmark) y opcionalmente su máscara para "
-"hacer coincidir, por ejemplo, 0xFF para coincidir con la marca 255 o 0x0/0x1 "
-"para coincidir con cualquier valor de marca par"
+"hacer coincidir, p. ej., 0xFF para coincidir con la marca 255 o 0x0/0x1 para "
+"coincidir con cualquier valor de marca par"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:908
 msgid "Specifies the link monitoring frequency in milliseconds"
@@ -13959,6 +13983,7 @@ msgstr ""
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:992
 msgid "The MAC address %h is already used by another static lease."
 msgstr ""
+"La dirección MAC %h ya está siendo utilizada por otra asignación estática."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1113
 msgid "The MTU must not exceed the parent device MTU of %d bytes"
@@ -14071,7 +14096,7 @@ msgstr ""
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:855
 msgid "The default fw4 table uses inet (IPv4+6)."
-msgstr ""
+msgstr "La tabla fw4 predeterminada utiliza inet (IPv4+6)."
 
 #: modules/luci-base/htdocs/luci-static/resources/ui.js:5648
 msgid ""
@@ -14098,7 +14123,7 @@ msgid ""
 "</abbr> <code>/dev/sda1</code>)"
 msgstr ""
 "El archivo de dispositivo de memoria o partición (<abbr title=\"Por "
-"ejemplo\">P. ej.</abbr> <code>/dev/sda1</code>)"
+"ejemplo\">P. ej.,</abbr> <code>/dev/sda1</code>)"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:579
 msgid "The device name \"%s\" is already taken"
@@ -14126,6 +14151,9 @@ msgid ""
 "The files are rewritten whenever a lease changes: a directory on volatile "
 "storage (e.g. under <code>/tmp</code>) avoids flash wear."
 msgstr ""
+"Los archivos se reescriben cada vez que cambia una asignación: un directorio "
+"en almacenamiento volátil (p. ej., en <code>/tmp</code>) evita el desgaste "
+"de la memoria flash."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:222
 msgid ""
@@ -14324,12 +14352,12 @@ msgid ""
 "greater network like the internet and other ports for a local network."
 msgstr ""
 "Los puertos de red de este dispositivo se pueden combinar en varias <abbr "
-"title='Virtual Local Area Network'>VLAN</abbr>s en las que los ordenadores "
-"pueden comunicarse directamente entre sí. Las <abbr title='Virtual Local "
-"Area Network'>VLAN</abbr>s se utilizan a menudo para separar diferentes "
-"segmentos de red. Suele haber, por defecto, un puerto de enlace ascendente "
-"para la conexión a la red siguiente, como internet, y otros puertos para una "
-"red local."
+"title='Red de área local virtual'>VLAN</abbr>s en las que los ordenadores "
+"pueden comunicarse directamente entre sí. Las <abbr title='Red de área local "
+"virtual'>VLAN</abbr>s se utilizan a menudo para separar diferentes segmentos "
+"de red. Suele haber, por defecto, un puerto de enlace ascendente para la "
+"conexión a la red siguiente, como internet, y otros puertos para una red "
+"local."
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:182
 msgid "The peer key fingerprint"
@@ -14492,11 +14520,12 @@ msgid ""
 "directives are used in preference to untagged ones. Note that one of mac, "
 "duid or hostname still needs to be specified (can be a wildcard)."
 msgstr ""
-"La construcción de etiquetas filtra qué directivas de host se utilizan; se "
-"puede proporcionar más de una etiqueta, en este caso la solicitud debe "
-"coincidir con todas ellas. Las directivas etiquetadas se usan con "
-"preferencia a las no etiquetadas. Tenga en cuenta que aún se debe "
-"especificar una de MAC, DUID o nombre de host (puede ser un comodín)."
+"La estructura de etiquetas filtra las directivas de host que se utilizan; se "
+"puede proporcionar más de una etiqueta, en cuyo caso la solicitud debe "
+"coincidir con todas ellas. Se utilizan las directivas etiquetadas con "
+"preferencia a las no etiquetadas. Tenga en cuenta que aún debe especificarse "
+"una de las siguientes opciones: MAC, DUID o nombre de host (puede ser un "
+"comodín)."
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/flash.js:120
 msgid ""
@@ -14562,7 +14591,7 @@ msgstr "No hay cambios para aplicar"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:280
 msgid "There are no self-generated addresses"
-msgstr ""
+msgstr "No hay direcciones autogeneradas"
 
 #: themes/luci-theme-bootstrap/ucode/template/themes/bootstrap/header.ut:60
 #: themes/luci-theme-footstrap/ucode/template/themes/footstrap/header.ut:194
@@ -15153,7 +15182,7 @@ msgstr "UUID"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:25
 msgid "Ultraviolet"
-msgstr ""
+msgstr "Ultravioleta"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:16
 #: modules/luci-base/htdocs/luci-static/resources/network.js:17
@@ -15233,7 +15262,7 @@ msgstr "No se puede verificar el PIN"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/system.js:153
 msgid "Unchecked means the timezone offset (E.g. GMT+1) is displayed"
-msgstr "Si no se marca, se muestra la diferencia horaria (por ejemplo, GMT+1)"
+msgstr "Si no se marca, se muestra la diferencia horaria (p. ej., GMT+1)"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1686
 msgid "Unconfigure"
@@ -15288,7 +15317,7 @@ msgstr "Método de conexión desconocido y no compatible."
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:908
 msgid "Unknown error"
-msgstr ""
+msgstr "Error desconocido"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:2507
 #: modules/luci-compat/luasrc/model/network.lua:1138
@@ -15503,14 +15532,14 @@ msgstr "Usa códigos de país ISO/IEC 3166 alpha2."
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/ipip6.js:78
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:84
 msgid "Use MTU on tunnel interface"
-msgstr "MTU a usar en el interfaz del túnel"
+msgstr "MTU a usar en la interfaz del túnel"
 
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6in4.js:85
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6rd.js:65
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/6to4.js:49
 #: protocols/luci-proto-ipv6/htdocs/luci-static/resources/protocol/map.js:80
 msgid "Use TTL on tunnel interface"
-msgstr "TTL a usar en el interfaz del túnel"
+msgstr "TTL a usar en la interfaz del túnel"
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:217
 msgid "Use VLAN tagging"
@@ -15580,7 +15609,7 @@ msgstr ""
 
 #: protocols/luci-proto-openvpn/htdocs/luci-static/resources/protocol/openvpn.js:581
 msgid "Use protocol"
-msgstr "Protocolo"
+msgstr "Usar protocolo"
 
 #: protocols/luci-proto-relay/htdocs/luci-static/resources/protocol/relay.js:179
 msgid "Use routing table"
@@ -15899,7 +15928,7 @@ msgstr ""
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:22
 msgid "Violet"
-msgstr ""
+msgstr "Violeta"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:474
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:1859
@@ -15924,12 +15953,12 @@ msgstr "WDS"
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1453
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1549
 msgid "WEP Open System"
-msgstr "WEP (sistema abierto)"
+msgstr "Sistema abierto WEP"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1454
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1550
 msgid "WEP Shared Key"
-msgstr "WEP (clave compartida)"
+msgstr "Clave compartida WEP"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2586
 msgid "WEP passphrase"
@@ -16094,9 +16123,9 @@ msgid ""
 "secondary IP addresses), and do not use --local to force binding to one "
 "specific address only"
 msgstr ""
-"Si dispone de más de una dirección IP (por ejemplo, varias interfaces o "
-"direcciones IP secundarias) y no utiliza --local para forzar la vinculación "
-"a una única dirección específica"
+"Si dispone de más de una dirección IP (p. ej., varias interfaces o "
+"direcciones IP secundarias) y no utiliza «--local» para forzar la "
+"vinculación a una única dirección específica"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:1278
 msgid ""
@@ -16122,11 +16151,11 @@ msgstr "Que se utiliza para acceder a este %s"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:20
 msgid "White"
-msgstr ""
+msgstr "Blanco"
 
 #: modules/luci-base/htdocs/luci-static/resources/network.js:786
 msgid "Wi-Fi %d"
-msgstr ""
+msgstr "Wi-Fi %d"
 
 #: modules/luci-compat/luasrc/view/cbi/wireless_modefreq.htm:194
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:616
@@ -16215,12 +16244,16 @@ msgid ""
 "With inet, dnsmasq uses the UCI family option if set, otherwise infers it "
 "from the set name or type."
 msgstr ""
+"Con inet, dnsmasq usa la opción UCI family si está establecida; de lo "
+"contrario, la deduce a partir del nombre o del tipo de conjunto."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:857
 msgid ""
 "With ip or ip6, dnsmasq adds only IPv4 or IPv6 addresses to the set, "
 "respectively."
 msgstr ""
+"Con ip o ip6, dnsmasq agrega solo direcciones IPv4 o IPv6 al conjunto, "
+"respectivamente."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:2227
 msgid "Workaround mode can only be used when acting as an access point."
@@ -16242,7 +16275,7 @@ msgstr "Escribir el registro del sistema en un archivo"
 
 #: modules/luci-mod-system/htdocs/luci-static/resources/view/system/leds.js:18
 msgid "Yellow"
-msgstr ""
+msgstr "Amarillo"
 
 #: modules/luci-base/htdocs/luci-static/resources/form.js:5200
 msgid "Yes"
@@ -16287,7 +16320,7 @@ msgstr ""
 
 #: modules/luci-base/ucode/template/error403.ut:9
 msgid "You do not have access to any page of this menu."
-msgstr ""
+msgstr "No tiene acceso a ninguna página de este menú."
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:340
 msgid "You may add multiple records for the same Target."
@@ -16347,11 +16380,13 @@ msgid ""
 "a DUID of an even number (20 to 260) of hexadecimal characters, optionally "
 "followed by \"%\" and an IAID of 1 to 8 hexadecimal characters"
 msgstr ""
+"un DUID de un número par (de 20 a 260) de caracteres hexadecimales, seguido "
+"opcionalmente de «%» y un IAID de 1 a 8 caracteres hexadecimales"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1120
 msgctxt "interfaces"
 msgid "all"
-msgstr ""
+msgstr "todo"
 
 #: modules/luci-mod-status/htdocs/luci-static/resources/view/status/dmesg.js:269
 msgid "and above"
@@ -16393,7 +16428,7 @@ msgstr "cualquiera"
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:57
 #: protocols/luci-proto-ppp/htdocs/luci-static/resources/protocol/pppoe.js:105
 msgid "auto"
-msgstr "auto"
+msgstr "automático"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:155
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:1157
@@ -16448,7 +16483,7 @@ msgstr "crear:"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dhcp.js:1119
 msgid "custom"
-msgstr ""
+msgstr "personalizado"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:62
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/wireless.js:64
@@ -16552,7 +16587,7 @@ msgstr "p. ej: vertedero"
 #: modules/luci-mod-network/htdocs/luci-static/resources/tools/network.js:155
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/interfaces.js:843
 msgid "enabled"
-msgstr "Activado"
+msgstr "activado"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/dns.js:695
 msgid "enabled (default)"
@@ -17110,7 +17145,7 @@ msgstr "dirección MAC válida"
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:783
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:799
 msgid "valid MAC address range"
-msgstr ""
+msgstr "rango de direcciones MAC válido"
 
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:1011
 msgid "valid UCI identifier"
@@ -17177,7 +17212,7 @@ msgstr "dirección MAC de multidifusión válida"
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:783
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:799
 msgid "valid multicast MAC address range"
-msgstr ""
+msgstr "rango de direcciones MAC de multidifusión válido"
 
 #: modules/luci-base/htdocs/luci-static/resources/validation.js:1035
 msgid ""
@@ -17298,7 +17333,7 @@ msgstr "« Volver"
 
 #: modules/luci-base/htdocs/luci-static/resources/tools/widgets.js:797
 msgid "…"
-msgstr ""
+msgstr "…"
 
 #: modules/luci-mod-network/htdocs/luci-static/resources/view/network/switch-vlan.js:926
 msgid "… and %d more."

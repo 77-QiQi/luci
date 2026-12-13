@@ -1,14 +1,15 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-06 10:54+0000\n"
-"Last-Translator: apemay <apemay@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-11 21:53+0000\n"
+"Last-Translator: Franco Castillo "
+"<castillofrancodamian@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/openwrt/"
 "luciapplicationsdockerman/es/>\n"
 "Language: es\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:505
 msgid "/mnt/path"
@@ -226,7 +227,7 @@ msgstr "Datos de uso de CPU no disponibles"
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:678
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/overview.js:169
 msgid "CPUs"
-msgstr "CPU"
+msgstr "CPUs"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:1939
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:517
@@ -1586,7 +1587,7 @@ msgstr "Publique el/los puerto/s del contenedor en el host"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/dockerman/common.js:361
 msgid "Pull"
-msgstr "Obtener"
+msgstr "Solicitar"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/dockerman/common.js:362
 msgid "Push"
@@ -1689,7 +1690,7 @@ msgstr "Ejecutar comando"
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:84
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:141
 msgid "Running"
-msgstr "Ejecutándose"
+msgstr "En ejecución"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container.js:833
 msgid "Running Processes"
@@ -1932,7 +1933,7 @@ msgstr ""
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/events.js:249
 msgid "Time"
-msgstr "Tiempo"
+msgstr "Hora"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/container_new.js:376
 msgid "Tmpfs"
@@ -1956,7 +1957,7 @@ msgstr "Token"
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/configuration.js:107
 msgid "Tokens and Passwords are not encrypted in the uci configuration."
-msgstr ""
+msgstr "Los tokens y las contraseñas no se cifran en la configuración de UCI."
 
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:82
 #: applications/luci-app-dockerman/htdocs/luci-static/resources/view/dockerman/containers.js:139
