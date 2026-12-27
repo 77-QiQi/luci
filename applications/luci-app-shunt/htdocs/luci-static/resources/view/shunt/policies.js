@@ -1,6 +1,5 @@
 'use strict';
 'require view';
-'require fs';
 'require ui';
 'require uci';
 'require form';
@@ -8,8 +7,6 @@
 'require tools.widgets as widgets';
 'require shunt.common as common';
 
-// `shunt refresh` re-reads the domain and address files in the running
-// daemon; its output is the count and the issues, worth showing as is.
 // A list file is a bare name under /tmp/shunt or an absolute path.
 function validateFile(section_id, value) {
 	if (value && (/\s/.test(value) || (value.charAt(0) !== '/' && value.indexOf('/') !== -1))) {
@@ -18,35 +15,13 @@ function validateFile(section_id, value) {
 	return true;
 }
 
-// The rules the daemon applies to a domain pattern, see match.uc: an
-// optional leading `*.` and nothing else of the kind, label aligned, the
-// same charset per label.
-function validateDomain(section_id, value) {
-	let v = String(value || '').trim().toLowerCase().replace(/\.+$/, '');
-
-	if (!v)
-		return true;
-	if (v.indexOf('*.') === 0)
-		v = v.substring(2);
-	if (v.indexOf('*') !== -1)
-		return _('A wildcard is only allowed as a leading *. label');
-	if (v.length > 253 || !/^[a-z0-9_-]{1,63}(\.[a-z0-9_-]{1,63})*$/.test(v))
-		return _('Expecting a domain like example.com or *.example.com');
+// A netifd interface of any name, or else the name of a device - in the shape
+// the service accepts.
+function validateInterface(section_id, value) {
+	if (value && uci.get('network', value, '.type') !== 'interface' && !/^[A-Za-z0-9_][A-Za-z0-9_.-]{0,14}$/.test(value)) {
+		return _('Expecting a logical interface or a valid device name');
+	}
 	return true;
-}
-
-function handleRefresh() {
-	return fs.exec('/usr/sbin/shunt', ['refresh'])
-		.then(function (res) {
-			const text = ((res.stdout || '') + (res.stderr || '')).trim();
-
-			ui.addNotification(null, E('pre', {}, [text || _('No output')]),
-				res.code === 0 ? 'info' : 'warning');
-		})
-		.catch(function (e) {
-			ui.addNotification(null,
-				E('p', {}, [_('Refresh failed: %s').format(e)]), 'error');
-		});
 }
 
 return view.extend({
@@ -115,6 +90,7 @@ return view.extend({
 			const v = L.toArray(this.cfgvalue(section_id));
 			return v.length ? v.join(' › ') : '-';
 		};
+		o.validate = validateInterface;
 
 		uci.sections('network', 'interface').forEach(function (n) {
 			if (n['.name'] !== 'loopback') {
@@ -131,10 +107,16 @@ return view.extend({
 
 		o = s.option(form.ListValue, 'fallback', _('Fallback Behavior'),
 			_('What new traffic does when the interface is down or, for a \
-				transparent proxy, when nothing listens on its port.'));
+				transparent proxy, when nothing listens on its port. Settings the service cannot use count as down.'));
 		o.value('main', _('Fall through to the normal uplink'));
 		o.value('block', _('Block the traffic (killswitch)'));
 		o.default = 'main';
+		// The service treats an unknown value as block. The select would show
+		// its first choice instead, and saving the policy would store that.
+		o.load = function (section_id) {
+			const v = form.ListValue.prototype.load.apply(this, arguments);
+			return (v == null || v === 'main' || v === 'block') ? v : 'block';
+		};
 		o.depends('action', 'route');
 		o.depends('action', 'tproxy');
 
@@ -199,7 +181,7 @@ return view.extend({
 
 		o = s.option(form.DynamicList, 'dst_file', _('Destination Address Files'),
 			_('Files with one address or prefix per line, IPv4 and IPv6 mixed, \
-				for large published ranges. A bare name lives under /tmp/shunt, an absolute path is used as given. After the file changed, refresh below.'));
+				for large published ranges. A bare name lives under /tmp/shunt, an absolute path is used as given, and files directly in /etc/shunt can be edited in LuCI. After the file changed, refresh below.'));
 		o.placeholder = 'ranges.txt';
 		o.modalonly = true;
 		o.validate = validateFile;
@@ -208,11 +190,11 @@ return view.extend({
 			_('example.com matches that name only, *.example.com matches its \
 				subdomains but not the apex - list both to cover both. A CDN name the domain points to by CNAME matches as well.'));
 		o.modalonly = true;
-		o.validate = validateDomain;
+		o.validate = common.validateDomain;
 
 		o = s.option(form.DynamicList, 'domain_file', _('Domain Files'),
 			_('Files with one domain pattern per line, for large or \
-				community-maintained lists. A bare name lives under /tmp/shunt, an absolute path is used as given. Entries from a file are learned by the DNS observer only, never polled; after the file changed, refresh below.'));
+				community-maintained lists. A bare name lives under /tmp/shunt, an absolute path is used as given, and files directly in /etc/shunt can be edited in LuCI. Entries from a file are learned by the DNS observer only, never polled; after the file changed, refresh below.'));
 		o.placeholder = 'community.txt';
 		o.modalonly = true;
 		o.validate = validateFile;
@@ -220,12 +202,12 @@ return view.extend({
 		o = s.option(form.Value, 'gw4', _('IPv4 Gateway Override'),
 			_('Only needed when the gateway discovered from netifd is wrong, and only for a policy with a single interface. \
 				Point to point interfaces need no gateway at all.'));
-		o.datatype = 'ip4addr';
+		o.datatype = 'ip4addr("nomask")';
 		o.modalonly = true;
 
 		o = s.option(form.Value, 'gw6', _('IPv6 Gateway Override'),
 			_('The same for IPv6: only when the discovered gateway is wrong, and only for a policy with a single interface.'));
-		o.datatype = 'ip6addr';
+		o.datatype = 'ip6addr("nomask")';
 		o.modalonly = true;
 
 		s = m.section(form.TypedSection, 'global');
@@ -249,7 +231,7 @@ return view.extend({
 					'style': 'float:none',
 					'disabled': ro,
 					'click': ui.createHandlerFn(this, function () {
-						return handleRefresh();
+						return common.handleRefresh();
 					})
 				}, [_('Refresh List Files')])
 			]);

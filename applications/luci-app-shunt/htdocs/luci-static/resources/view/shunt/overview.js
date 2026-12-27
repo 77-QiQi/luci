@@ -145,7 +145,7 @@ function renderSnoop(svc) {
 		return E('tr', { 'class': 'tr' }, [
 			E('td', { 'class': 'td left' }, [
 				dropLabel(k),
-				E('span', { 'class': 'shunt-key' }, k)
+				E('span', { 'class': 'shunt-key' }, [k])
 			]),
 			E('td', { 'class': 'td right' }, ['%d'.format(drops[k])])
 		]);
@@ -172,7 +172,10 @@ function renderSnoop(svc) {
 // probes are per interface, and every policy on it falls back together. Of a
 // policy with several interfaces, the one its new connections use is marked.
 function renderIface(p, devices, active) {
-	const name = p.interface || (p.tproxy_port ? ':%d'.format(p.tproxy_port) : '-');
+	// A tproxy policy without a port is one that cannot be proxied: only its
+	// rejects are in place.
+	const name = p.interface || (p.tproxy_port ? ':%d'.format(p.tproxy_port)
+		: (p.action === 'tproxy') ? _('blocked') : '-');
 	const h = (devices && p.iface) ? devices[p.iface] : null;
 	const inuse = (p.members > 1 && !p.inbound && active && active[p.name] === p.member)
 		? E('span', { 'class': 'shunt-key' }, _('in use')) : '';
@@ -187,7 +190,7 @@ function renderIface(p, devices, active) {
 			? _('answers the health probes')
 			: _('no answer to the health probes since %s')
 				.format(new Date(h.since * 1000).toLocaleTimeString())
-	}, [dot(h.alive ? 'ok' : 'warn'), E('span', {}, name), inuse]);
+	}, [dot(h.alive ? 'ok' : 'warn'), E('span', {}, [name]), inuse]);
 }
 
 function renderTrack(svc) {
@@ -217,6 +220,7 @@ function renderPolicies(st) {
 			E('th', { 'class': 'th' }, _('Table')),
 			E('th', { 'class': 'th' }, _('Rules')),
 			E('th', { 'class': 'th' }, _('Routes')),
+			E('th', { 'class': 'th', 'title': _('Open connections carrying this mark, from the conntrack table - running flows included, refreshed every 10 seconds.') }, _('Connections')),
 			E('th', { 'class': 'th' }, _('Fallback'))
 		])
 	];
@@ -251,6 +255,7 @@ function renderPolicies(st) {
 			E('td', { 'class': 'td' }, [bypass ? '-' : fmtCount(p.rt_table)]),
 			E('td', { 'class': 'td' }, [bypass ? '-' : fmtCount(p.rules)]),
 			E('td', { 'class': 'td' }, [bypass ? '-' : fmtCount(p.routes)]),
+			E('td', { 'class': 'td' }, [bypass ? '-' : fmtCount(p.connections)]),
 			E('td', { 'class': 'td' }, [bypass ? '-' : (p.fallback || 'main')])
 		]));
 	});
@@ -275,7 +280,7 @@ function renderIssues(st) {
 	return E('div', { 'class': 'shunt-block' }, [
 		E('div', { 'class': 'shunt-label' }, _('Rejected settings')),
 		E('ul', { 'class': 'shunt-issues' }, items),
-		E('div', { 'class': 'shunt-sub' }, _('These entries were skipped. Everything else was applied - a rejected entry never takes the service down.'))
+		E('div', { 'class': 'shunt-sub' }, _('These entries are not used, everything else was applied. A policy that cannot work without them follows its fallback: with block its traffic is stopped.'))
 	]);
 }
 
@@ -381,10 +386,10 @@ return view.extend({
 
 			setNodes('shunt-learned', E('span', {}, [
 				svc ? fmtCount(svc.dedupe) : '-',
-				capped.length ? E('div', { 'class': 'shunt-sub' },
+				capped.length ? E('div', { 'class': 'shunt-sub' }, [
 					_('limit reached: %s').format(capped.map(function (n) {
 						return '%s (%d)'.format(n, svc.capped[n]);
-					}).join(', '))) : '']));
+					}).join(', '))]) : '']));
 			setNodes('shunt-poll', E('span', {}, [svc?.poll
 				? (svc.poll.resolv
 					? _('%d name(s) every %ds').format(svc.poll.names, svc.poll.interval)
@@ -426,7 +431,7 @@ return view.extend({
 
 		poll.add(function () {
 			return L.resolveDefault(getStatus(), null).then(update);
-		}, 5);
+		}, 2);
 
 		// The status subtree only exists once m.render() has resolved and
 		// View.__init__ has attached the nodes; a direct call here would find
@@ -460,7 +465,7 @@ return view.extend({
 		o.placeholder = '300';
 
 		o = s.taboption('general', form.Value, 'entry_ttl', _('Maximum Entry Lifetime'),
-			_('Ceiling in seconds for a learned address in its Set. An address learned from a DNS answer expires with the TTL of that answer, clamped to the range 60 to this value; a polled address uses this value. Keep it well above the poll interval.'));
+			_('Ceiling in seconds for a learned address in its Set. An address learned from a DNS answer expires with the TTL of that answer, clamped to the range 300 to this value, and a later answer only ever extends it; a polled address uses this value. Keep it well above the poll interval.'));
 		o.datatype = 'and(uinteger,min(60))';
 		o.placeholder = '1200';
 		o.validate = function (section_id, value) {
